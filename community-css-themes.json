@@ -4061,5 +4061,12 @@
     "repo": "surprisedduck/obsidian-orange-book-cloth",
     "screenshot": "screenshot.png",
     "modes": ["dark"]
+  },
+  {
+    "name": "Lapfly",
+    "author": "johncattrall",
+    "repo": "johncattrall/obsidian-lapfly",
+    "screenshot": "screenshot/lapfly-screenshot-dark.png",
+    "modes": ["dark", "light"]
   }
 ]
